@@ -1,0 +1,5 @@
+{
+  "name": "VK Travel Expenses.",
+  "description": "A comprehensive travel and fuel expenditure tracker with location logging, fuel intake management, and PDF report generation for vehicles.",
+  "requestFramePermissions": []
+}
